@@ -1,0 +1,11 @@
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\bin\Debug\net8.0\AI.MON.Infrastructure.deps.json
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\bin\Debug\net8.0\AI.MON.Infrastructure.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\bin\Debug\net8.0\AI.MON.Infrastructure.pdb
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\obj\Debug\net8.0\AI.MON.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\obj\Debug\net8.0\AI.MON.Infrastructure.AssemblyInfoInputs.cache
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\obj\Debug\net8.0\AI.MON.Infrastructure.AssemblyInfo.cs
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\obj\Debug\net8.0\AI.MON.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\obj\Debug\net8.0\AI.MON.Infrastructure.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\obj\Debug\net8.0\refint\AI.MON.Infrastructure.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\obj\Debug\net8.0\AI.MON.Infrastructure.pdb
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Infrastructure\obj\Debug\net8.0\ref\AI.MON.Infrastructure.dll

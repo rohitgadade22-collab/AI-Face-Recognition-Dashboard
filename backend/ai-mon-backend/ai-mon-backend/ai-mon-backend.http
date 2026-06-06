@@ -1,0 +1,6 @@
+@ai_mon_backend_HostAddress = http://localhost:5069
+
+GET {{ai_mon_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,127 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "AI.MON.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/AI.MON.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AI.MON.Domain.dll": {}
+        }
+      },
+      "AI.MON.Shared/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/AI.MON.Shared.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AI.MON.Shared.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AI.MON.Domain/1.0.0": {
+      "type": "project",
+      "path": "../AI.MON.Domain/AI.MON.Domain.csproj",
+      "msbuildProject": "../AI.MON.Domain/AI.MON.Domain.csproj"
+    },
+    "AI.MON.Shared/1.0.0": {
+      "type": "project",
+      "path": "../AI.MON.Shared/AI.MON.Shared.csproj",
+      "msbuildProject": "../AI.MON.Shared/AI.MON.Shared.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "AI.MON.Domain >= 1.0.0",
+      "AI.MON.Shared >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Pawan\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {},
+    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\Project\\ai-mon\\backend\\AI.MON.API\\AI.MON.Application\\AI.MON.Application.csproj",
+      "projectName": "AI.MON.Application",
+      "projectPath": "D:\\Project\\ai-mon\\backend\\AI.MON.API\\AI.MON.Application\\AI.MON.Application.csproj",
+      "packagesPath": "C:\\Users\\Pawan\\.nuget\\packages\\",
+      "outputPath": "D:\\Project\\ai-mon\\backend\\AI.MON.API\\AI.MON.Application\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+        "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Pawan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "D:\\Project\\ai-mon\\backend\\AI.MON.API\\AI.MON.Domain\\AI.MON.Domain.csproj": {
+              "projectPath": "D:\\Project\\ai-mon\\backend\\AI.MON.API\\AI.MON.Domain\\AI.MON.Domain.csproj"
+            },
+            "D:\\Project\\ai-mon\\backend\\AI.MON.API\\AI.MON.Shared\\AI.MON.Shared.csproj": {
+              "projectPath": "D:\\Project\\ai-mon\\backend\\AI.MON.API\\AI.MON.Shared\\AI.MON.Shared.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.200"
+    },
+    "frameworks": {
+      "net8.0": {
+        "framework": "net8.0",
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.204/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

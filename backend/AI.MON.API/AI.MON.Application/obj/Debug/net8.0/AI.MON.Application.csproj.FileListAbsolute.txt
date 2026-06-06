@@ -1,0 +1,11 @@
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\bin\Debug\net8.0\AI.MON.Application.deps.json
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\bin\Debug\net8.0\AI.MON.Application.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\bin\Debug\net8.0\AI.MON.Application.pdb
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\obj\Debug\net8.0\AI.MON.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\obj\Debug\net8.0\AI.MON.Application.AssemblyInfoInputs.cache
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\obj\Debug\net8.0\AI.MON.Application.AssemblyInfo.cs
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\obj\Debug\net8.0\AI.MON.Application.csproj.CoreCompileInputs.cache
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\obj\Debug\net8.0\AI.MON.Application.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\obj\Debug\net8.0\refint\AI.MON.Application.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\obj\Debug\net8.0\AI.MON.Application.pdb
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Application\obj\Debug\net8.0\ref\AI.MON.Application.dll

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AI.MON.API/AI.MON.API.csproj" />
+  <Project Path="AI.MON.Application/AI.MON.Application.csproj" />
+  <Project Path="AI.MON.Domain/AI.MON.Domain.csproj" />
+  <Project Path="AI.MON.Infrastructure/AI.MON.Infrastructure.csproj" />
+  <Project Path="AI.MON.Persistence/AI.MON.Persistence.csproj" />
+  <Project Path="AI.MON.Shared/AI.MON.Shared.csproj" />
+</Solution>

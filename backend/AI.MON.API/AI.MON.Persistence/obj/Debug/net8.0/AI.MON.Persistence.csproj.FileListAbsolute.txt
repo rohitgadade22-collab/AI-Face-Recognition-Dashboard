@@ -1,0 +1,11 @@
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\bin\Debug\net8.0\AI.MON.Persistence.deps.json
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\bin\Debug\net8.0\AI.MON.Persistence.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\bin\Debug\net8.0\AI.MON.Persistence.pdb
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\obj\Debug\net8.0\AI.MON.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\obj\Debug\net8.0\AI.MON.Persistence.AssemblyInfoInputs.cache
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\obj\Debug\net8.0\AI.MON.Persistence.AssemblyInfo.cs
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\obj\Debug\net8.0\AI.MON.Persistence.csproj.CoreCompileInputs.cache
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\obj\Debug\net8.0\AI.MON.Persistence.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\obj\Debug\net8.0\refint\AI.MON.Persistence.dll
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\obj\Debug\net8.0\AI.MON.Persistence.pdb
+D:\Project\ai-mon\backend\AI.MON.API\AI.MON.Persistence\obj\Debug\net8.0\ref\AI.MON.Persistence.dll
